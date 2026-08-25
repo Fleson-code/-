@@ -1,0 +1,20 @@
+# 本地邮件配置（含 SMTP 授权码），禁止进入版本库
+mail_config.local.json
+
+# 检索结果临时中间文件
+tender_results_input.json
+
+# 日志目录
+logs/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 测试/临时输出
+*.tmp
+
+# 生成的报告
+招标周报_*.md
+招标周报_*.docx
